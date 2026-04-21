@@ -1,0 +1,39 @@
+# SEO Optimize robots.txt
+# Controls search engine crawler access to your website
+
+# Allow all search engines to crawl all pages
+User-agent: *
+Allow: /
+Disallow: 
+
+# Specify sitemap location
+Sitemap: https://www.seooptimize.com/sitemap.xml
+
+# Additional sitemaps if you have multiple
+# Sitemap: https://www.seooptimize.com/sitemap-products.xml
+# Sitemap: https://www.seooptimize.com/sitemap-blog.xml
+
+# Crawl delay (optional - milliseconds between requests)
+# Crawl-delay: 1
+
+# Request-rate (optional - requests per time period)
+# Request-rate: 1/10
+
+# Specific rules for Googlebot (optional)
+# User-agent: Googlebot
+# Allow: /
+# Crawl-delay: 0
+
+# Block bad bots (optional - adjust as needed)
+# User-agent: AhrefsBot
+# Disallow: /
+# 
+# User-agent: SemrushBot
+# Disallow: /
+
+# Additional notes:
+# - Place this file in your root directory (/robots.txt)
+# - Test with Google Search Console: https://search.google.com/search-console
+# - Check syntax at: https://www.seobility.net/en/seocheck/robots-txt-check/
+# - Most websites use allow-all policy (shown above)
+# - Only block crawlers if you have a specific reason
